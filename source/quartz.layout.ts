@@ -56,5 +56,6 @@ export const defaultListPageLayout: PageLayout = {
       folderDefaultState: "collapsed",
       useSavedState: true,
     }),
+    Component.Graph(),
   ],
 }
