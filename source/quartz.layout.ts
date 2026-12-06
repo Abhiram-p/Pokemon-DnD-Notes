@@ -29,7 +29,10 @@ export const defaultContentPageLayout: PageLayout = {
     Component.DesktopOnly(Component.Explorer()),
   ],
   right: [
-    Component.Graph(),
+    Component.Graph({
+      localGraph: { depth: 1, scale: 1, repelForce: 0.8, centerForce: 0.35, linkDistance: 55, fontSize: 0.5, opacityScale: 0.7, showTags: false },
+      globalGraph: { depth: -1, scale: 0.85, repelForce: 0.9, centerForce: 0.3, linkDistance: 65, fontSize: 0.45, opacityScale: 0.6, showTags: false },
+    }),
     Component.DesktopOnly(Component.TableOfContents()),
     Component.Backlinks(),
   ],
