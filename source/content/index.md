@@ -5,12 +5,14 @@ publish: true
 
 # Pokémon D&D
 
-A field guide to the Verdantia campaign: its region, characters, Pokémon, factions, and adventures.
+A field guide and campaign archive for the Pokémon D&D campaign.
 
-## Explore the campaign
+The complete notes are currently published from the private vault's Markdown content. This site is the public reading copy.
 
-- [[Regions/Verdantia|Verdantia Region]]
+## Start exploring
 
-## About this archive
+- [[Pokemon D&D|Campaign index]]
+- [[Regions/Verdantia|Verdantia region]]
+- [[Regions/quest-board|Quest board]]
 
-This site is a curated public companion to the campaign vault. It contains only notes explicitly marked for publication.
+Use the Explorer on the left to browse the campaign by folder. Use the graph on the right for linked-note navigation.
