@@ -10,4 +10,4 @@ This note records where **Golem** appears in the current campaign material. Indi
 ## Campaign connections
 
 - [[NPCs/Timmy]]
-- [[Regions/session-3-courage-beneath-the-surface]]
+- [[Regions/Verdantia/session-3-courage-beneath-the-surface]]

@@ -10,4 +10,4 @@ Rotom is part of [[Player Characters/Mea]]'s team. During the Ribbon Competition
 ## Campaign connections
 
 - [[Player Characters/Mea]]
-- [[Regions/session-4-the-rainbow-before-the-mystery]]
+- [[Regions/Verdantia/session-4-the-rainbow-before-the-mystery]]

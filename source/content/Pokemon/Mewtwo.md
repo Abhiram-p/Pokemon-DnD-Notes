@@ -16,4 +16,4 @@ A hologram left by Mewtwo is discovered after the party reaches the laboratory's
 - [[NPCs/Professor Harbour]]
 - [[Player Characters/Bruce Harbour]]
 - [[Factions/Team Rocket]]
-- [[Regions/session-5-the-mew-mystery]]
+- [[Regions/Verdantia/session-5-the-mew-mystery]]

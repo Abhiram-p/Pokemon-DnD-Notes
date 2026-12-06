@@ -10,4 +10,4 @@ This note records where **Raticate** appears in the current campaign material. I
 ## Campaign connections
 
 - [[NPCs/Blaze (Berry Farmer)]]
-- [[Regions/session-6-the-berry-mystery]]
+- [[Regions/Verdantia/session-6-the-berry-mystery]]

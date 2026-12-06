@@ -11,4 +11,4 @@ Professor Harbour's research team discovered a fossil containing genetic materia
 
 - [[NPCs/Professor Harbour]]
 - [[Pokemon/Mewtwo]]
-- [[Regions/session-5-the-mew-mystery]]
+- [[Regions/Verdantia/session-5-the-mew-mystery]]

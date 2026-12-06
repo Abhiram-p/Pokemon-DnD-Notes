@@ -9,4 +9,4 @@ This note records where **Tauros** appears in the current campaign material. Ind
 
 ## Campaign connections
 
-- [[Regions/session-1-pilot]]
+- [[Regions/Verdantia/session-1-pilot]]
