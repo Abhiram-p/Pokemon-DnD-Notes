@@ -48,7 +48,7 @@ Their partner Pokémon ran into the woods after being frightened by something. F
 
 **Reward:** 250 pokecoins and a Potion each for the party.
 
-- [x] **[[Regions/session-7-trouble-at-the-creek|Trouble at the Creek]]**
+- [x] **[[session-7-trouble-at-the-creek|Trouble at the Creek]]**
 
 Details
 
@@ -82,7 +82,7 @@ Investigate reports of strange lights and frightened Pokémon near the forest af
 
 ## Related campaign notes
 
-- [[Regions/session-6-the-berry-mystery|The Very Berry Mystery]]
-- [[Regions/session-7-trouble-at-the-creek|Trouble at the Creek]]
+- [[session-6-the-berry-mystery|The Very Berry Mystery]]
+- [[session-7-trouble-at-the-creek|Trouble at the Creek]]
 - [[NPCs/Blaze (Berry Farmer)|Blaze, the berry farmer]]
 - [[Pokemon D&D]]

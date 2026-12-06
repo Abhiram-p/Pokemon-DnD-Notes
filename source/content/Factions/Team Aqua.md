@@ -11,6 +11,6 @@ The notes do not yet establish Team Aqua's wider goals or its relationship with 
 
 ## Connections
 
-- [[Regions/session-5-the-mew-mystery]]
+- [[session-5-the-mew-mystery]]
 - [[Pokemon/Mewtwo]]
 - [[Factions/Team Rocket]]

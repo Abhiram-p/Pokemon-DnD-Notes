@@ -10,4 +10,4 @@ During the berry-farm investigation, the party follows a Sprigatito that appears
 ## Campaign connections
 
 - [[NPCs/Blaze (Berry Farmer)]]
-- [[Regions/session-6-the-berry-mystery]]
+- [[session-6-the-berry-mystery]]
