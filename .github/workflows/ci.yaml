@@ -8,7 +8,7 @@ on:
 # Avoid overlapping GitHub Pages deployments when multiple commits are pushed quickly.
 concurrency:
   group: pages-${{ github.repository }}
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   build-and-test:
