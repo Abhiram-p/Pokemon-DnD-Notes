@@ -26,19 +26,20 @@ export const defaultContentPageLayout: PageLayout = {
     Component.MobileOnly(Component.Spacer()),
     Component.Search(),
     Component.Darkmode(),
-    Component.DesktopOnly(Component.Explorer()),
   ],
   right: [
-    Component.Graph({
-      localGraph: { depth: 1, scale: 1, repelForce: 0.8, centerForce: 0.35, linkDistance: 55, fontSize: 0.5, opacityScale: 0.7, showTags: false },
-      globalGraph: { depth: -1, scale: 0.85, repelForce: 0.9, centerForce: 0.3, linkDistance: 65, fontSize: 0.45, opacityScale: 0.6, showTags: false },
+    Component.Explorer({
+      title: "Campaign tree",
+      folderClickBehavior: "collapse",
+      folderDefaultState: "collapsed",
+      useSavedState: true,
     }),
     Component.DesktopOnly(Component.TableOfContents()),
     Component.Backlinks(),
   ],
 }
 
-// components for pages that display lists of pages  (e.g. tags or folders)
+// components for pages that display lists of pages (e.g. tags or folders)
 export const defaultListPageLayout: PageLayout = {
   beforeBody: [Component.Breadcrumbs(), Component.ArticleTitle(), Component.ContentMeta()],
   left: [
@@ -46,7 +47,13 @@ export const defaultListPageLayout: PageLayout = {
     Component.MobileOnly(Component.Spacer()),
     Component.Search(),
     Component.Darkmode(),
-    Component.DesktopOnly(Component.Explorer()),
   ],
-  right: [],
+  right: [
+    Component.Explorer({
+      title: "Campaign tree",
+      folderClickBehavior: "collapse",
+      folderDefaultState: "collapsed",
+      useSavedState: true,
+    }),
+  ],
 }
