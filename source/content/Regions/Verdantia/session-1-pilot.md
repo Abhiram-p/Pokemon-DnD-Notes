@@ -25,13 +25,13 @@ Players received their letters to the Pokemon academy, come to Research town and
 
 team find [[Factions/Team Rocket|Team Rocket]] excavators and a tent, defeat [[NPCs/Jessie|Jessie]] and [[NPCs/James|James]] and save the day and Lily finds an electric stone
 
-![[Session 1 - Pilot/image.png]]
+![[Regions/Verdantia/Session 1 - Pilot/image.png]]
 
-![[Session 1 - Pilot/image 1.png]]
+![[Regions/Verdantia/Session 1 - Pilot/image 1.png]]
 
-![[Session 1 - Pilot/image 2.png]]
+![[Regions/Verdantia/Session 1 - Pilot/image 2.png]]
 
-![[Session 1 - Pilot/image 3.png]]
+![[Regions/Verdantia/Session 1 - Pilot/image 3.png]]
 
 ## Supporting files
 

@@ -16,7 +16,7 @@ The party discovers a hidden laboratory, learns the truth behind Mewtwo, and esc
 
 On their way to the berry farm, the party notices a Pidgey staring at something deep in the forest. When they take a picture, it reveals purple psychic energy oozing from the forest floor and disturbing the surrounding nature. The players investigate and begin digging, eventually uncovering a trapdoor. Below it, they find a hallway marked with blood.
 
-![[Session 5 - The Mew Mystery/Mystic_Forest_Vortex_and_Watchful_Bird.png]]
+![[Regions/Verdantia/Session 5 - The Mew Mystery/Mystic_Forest_Vortex_and_Watchful_Bird.png]]
 
 Further inside, the party discovers a Charmander suspended in water and preserved in an unusual fluid. Mae retrieves it and carries it with her as they explore the hidden facility.
 
@@ -26,11 +26,11 @@ Harbour reveals that powerful organizations want to use Mewtwo to pursue their o
 
 He urges Bruce to question those who claim they are saving the world, avoid blindly trusting noble causes, and not let the pursuit of truth consume his life. Bruce owes him neither a legacy nor revenge; Harbour wants him to live his own life. Harbour confirms that he has decided to set Mewtwo free. Before he can finish the recording, armed intruders wearing shirts marked with an **R** break into the laboratory. Bruce makes a copy of the recording.
 
-![[Session 5 - The Mew Mystery/top_down_isometric_orthographic_dungeon_map_illust(1).png]]
+![[Regions/Verdantia/Session 5 - The Mew Mystery/top_down_isometric_orthographic_dungeon_map_illust(1).png]]
 
 The party reaches the first floor and finds the laboratory where [[Pokemon/Mewtwo|Mewtwo]] was kept, but the room has been shattered. A tunnel leads out of the facility.They find a hologram from Mewtwo left behind which explained them of his POV Once outside, the players call [[NPCs/Professor Mario Koppa|Professor Mario Koppa]], who had worked on the research with [[NPCs/Professor Harbour|Professor Harbour]]. Mario denies being involved. Bruce ends the call with the two-word phrase, **“Mew mew.”**
 
-![[Session 5 - The Mew Mystery/Cyan_Ritual_Labyrinth_Battlemat.png]]
+![[Regions/Verdantia/Session 5 - The Mew Mystery/Cyan_Ritual_Labyrinth_Battlemat.png]]
 
 The party then hears a [[Factions/Team Rocket|Team Rocket]] helicopter approaching and hides. A Team Rocket grunt gets out, checks the area after an alarm was triggered, reports that nobody is there, and leaves. Soon after, the players encounter two grunts wearing blue-and-white striped shirts. The party defeats them, but the grunts flee, shouting that this is not the last the players will see of **[[Factions/Team Aqua|Team Aqua]]**.
 

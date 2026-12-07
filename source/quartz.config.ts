@@ -16,7 +16,7 @@ const config: QuartzConfig = {
       provider: "plausible",
     },
     locale: "en-US",
-    baseUrl: "abhiram-p.github.io/Pokemon-DnD-Notes",
+    baseUrl: "bl4233.github.io/Pokemon-DnD-Notes",
     ignorePatterns: ["private", "templates", ".obsidian"],
     defaultDateType: "created",
     theme: {
