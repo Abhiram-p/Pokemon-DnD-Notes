@@ -29,3 +29,4 @@ Verdantia is the first region the party travels through after arriving in Resear
 - [[session-6-the-berry-mystery]]
 - [[session-7-trouble-at-the-creek]]
 - [[session-8-the-pokemon-night-festival]]
+- [[session-9-verdantia-coordinator-battle]]
