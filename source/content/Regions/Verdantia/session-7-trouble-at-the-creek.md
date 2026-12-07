@@ -12,23 +12,19 @@ The party investigates reports of disappearing fish near the creek.
 
 ## Session summary
 
-> [!info] Notion image attachment not downloaded
-> Original attachment reference: `notion-file-block://40dc9d4b-1f09-8065-b8f3-cd431985f87d/110ef884-ee0d-42f9-90cf-d9035edcb353?space_id=56ac9d4b-1f09-8126-81a3-0003daebb086&name=image.png`
+![[Session 7 - Trouble at the Creek/image.png]]
 
 The party discovers that the fish have disappeared from the creek. While investigating, they find a waste pipe discharging toxic chemicals into the water. The trail leads them to a **Muk**, which they defeat.
 
-> [!info] Notion image attachment not downloaded
-> Original attachment reference: `notion-file-block://40dc9d4b-1f09-80ce-99bf-d4153a7b200c/0edd7752-933e-4ab2-85bc-ca92b7e05df1?space_id=56ac9d4b-1f09-8126-81a3-0003daebb086&name=image.png`
+![[Session 7 - Trouble at the Creek/image 1.png]]
 
 Following the pipe upstream, the party traces the chemical discharge to a data center. Inside, they discover that the facility is harvesting data from Pokédex devices across the region. The operation is being run by **[[NPCs/Jessie|Jessie]] and [[NPCs/James|James]]**.
 
-> [!info] Notion image attachment not downloaded
-> Original attachment reference: `notion-file-block://40dc9d4b-1f09-8060-917d-f593d4aac199/e6e677ab-62e3-41d7-94c6-e0c218a160b8?space_id=56ac9d4b-1f09-8126-81a3-0003daebb086&name=image.png`
+![[Session 7 - Trouble at the Creek/image 2.png]]
 
 The party pulls the fire alarm and destroys the servers before leaving the facility.
 
-> [!info] Notion image attachment not downloaded
-> Original attachment reference: `notion-file-block://40dc9d4b-1f09-8028-a61d-f4b7e9eb70e7/fdec0411-7024-4d62-903b-f077e3c70388?space_id=56ac9d4b-1f09-8126-81a3-0003daebb086&name=image.png`
+![[Session 7 - Trouble at the Creek/image 3.png]]
 
 Afterward, the party returns to the Pokémon Center and checks on Charmander with [[NPCs/Nurse Joy|Nurse Joy]]. They learn that [[Pokemon/Charmander|Charmander]]’s flame is extremely weak and that it is fighting for its life.
 

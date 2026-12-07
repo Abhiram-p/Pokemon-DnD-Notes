@@ -16,16 +16,13 @@ session_date: "2026-10-11T12:00:00.000Z"
 
 The players return a few days later and Timmy has cleaned up the place and there are now people visiting the place
 
-> [!info] Notion image attachment not downloaded
-> Original attachment reference: `notion-file-block://403c9d4b-1f09-8036-9097-d5a5a2427486/4d337e9c-270d-4e2c-bd25-625f532dabab?space_id=56ac9d4b-1f09-8126-81a3-0003daebb086&name=Riverrun_Gym__A_Welcoming_Leaf-Themed_Pokmon_Hub.png`
+![[Session 4 - The Rainbow Before the Mystery/Riverrun_Gym__A_Welcoming_Leaf-Themed_Pokmon_Hub.png]]
 
-> [!info] Notion image attachment not downloaded
-> Original attachment reference: `notion-file-block://403c9d4b-1f09-800d-8533-de1dd8b88fa3/2c13b3b8-0ae5-4a07-a596-099d6d02ee32?space_id=56ac9d4b-1f09-8126-81a3-0003daebb086&name=Riverrun_Gym__A_Lively_Grassland_Hub.png`
+![[Session 4 - The Rainbow Before the Mystery/Riverrun_Gym__A_Lively_Grassland_Hub.png]]
 
 The players face Gym Leader [[NPCs/Timmy|Timmy]] in a fierce battle. [[Player Characters/Sakaki|Thor]] secures his first piece of the badge, while [[Player Characters/Pranav|Blak]] fights hard but falls short. Timmy tells Blak to return when he has earned at least two pieces if he hopes to win the third.
 
-> [!info] Notion image attachment not downloaded
-> Original attachment reference: `notion-file-block://403c9d4b-1f09-80cd-baae-e32b8fdd2d4a/3524b026-eee3-44fb-8bfe-becd4653b197?space_id=56ac9d4b-1f09-8126-81a3-0003daebb086&name=Emerald_Leaf_Emblem_Animation.png`
+![[Session 4 - The Rainbow Before the Mystery/Emerald_Leaf_Emblem_Animation.png]]
 
 Following Timmy’s suggestion, the party heads toward the next city, where a Pokémon Ribbon Competition is being held. [[Player Characters/Mea|Mea]] signs up and meets her three opponents:
 

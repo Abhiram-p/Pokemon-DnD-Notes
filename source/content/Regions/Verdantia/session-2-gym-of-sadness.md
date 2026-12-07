@@ -18,14 +18,11 @@ The players travel to the [[Regions/Verdantia|Verdantia Region]] and catch a few
 
 They arrive at a run-down Gym and meet its depressed Gym Leader, Timmy. The session ends with the party facing the question of how they can help him regain his spirits.
 
-> [!info] Notion image attachment not downloaded
-> Original attachment reference: `notion-file-block://403c9d4b-1f09-805f-b595-e0347158817f/199f96a4-ddac-4dc1-b638-64fc06afed3d?space_id=56ac9d4b-1f09-8126-81a3-0003daebb086&name=image.png`
+![[Session 2 - Gym of sadness/image.png]]
 
-> [!info] Notion image attachment not downloaded
-> Original attachment reference: `notion-file-block://403c9d4b-1f09-800d-891c-f53e0b9fe7cc/8660125c-86cc-45af-872a-7c30399afafc?space_id=56ac9d4b-1f09-8126-81a3-0003daebb086&name=image.png`
+![[Session 2 - Gym of sadness/image 1.png]]
 
-> [!info] Notion image attachment not downloaded
-> Original attachment reference: `notion-file-block://403c9d4b-1f09-80f6-b4d1-ff6c776eee23/b6863b0f-9849-4214-92fc-26be4659b857?space_id=56ac9d4b-1f09-8126-81a3-0003daebb086&name=image.png`
+![[Session 2 - Gym of sadness/image 2.png]]
 
 ---
 
