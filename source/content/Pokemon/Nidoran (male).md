@@ -12,4 +12,4 @@ This note records where **Nidoran (male)** appears in the current campaign mater
 - [[Player Characters/Sakaki]]
 - [[Player Characters/Mea]]
 - [[Player Characters/Vi]]
-- [[Regions/Verdantia/session-2-gym-of-sadness]]
+- [[session-2-gym-of-sadness]]

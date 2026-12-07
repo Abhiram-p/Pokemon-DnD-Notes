@@ -10,4 +10,4 @@ This note records where **Venusaur** appears in the current campaign material. I
 ## Campaign connections
 
 - [[NPCs/Timmy]]
-- [[Regions/Verdantia/session-3-courage-beneath-the-surface]]
+- [[session-3-courage-beneath-the-surface]]

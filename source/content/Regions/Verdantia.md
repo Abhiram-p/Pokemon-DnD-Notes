@@ -21,11 +21,11 @@ Verdantia is the first region the party travels through after arriving in Resear
 
 ## Session log
 
-- [[Regions/Verdantia/session-1-pilot]]
-- [[Regions/Verdantia/session-2-gym-of-sadness]]
-- [[Regions/Verdantia/session-3-courage-beneath-the-surface]]
-- [[Regions/Verdantia/session-4-the-rainbow-before-the-mystery]]
-- [[Regions/Verdantia/session-5-the-mew-mystery]]
-- [[Regions/Verdantia/session-6-the-berry-mystery]]
-- [[Regions/Verdantia/session-7-trouble-at-the-creek]]
-- [[Regions/Verdantia/session-8-the-pokemon-night-festival]]
+- [[session-1-pilot]]
+- [[session-2-gym-of-sadness]]
+- [[session-3-courage-beneath-the-surface]]
+- [[session-4-the-rainbow-before-the-mystery]]
+- [[session-5-the-mew-mystery]]
+- [[session-6-the-berry-mystery]]
+- [[session-7-trouble-at-the-creek]]
+- [[session-8-the-pokemon-night-festival]]

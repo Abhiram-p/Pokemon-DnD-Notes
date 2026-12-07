@@ -10,4 +10,4 @@ This note records where **Pidgey** appears in the current campaign material. Ind
 ## Campaign connections
 
 - [[Player Characters/Pranav]]
-- [[Regions/Verdantia/session-5-the-mew-mystery]]
+- [[session-5-the-mew-mystery]]

@@ -12,4 +12,4 @@ This note records where **Rattata** appears in the current campaign material. In
 - [[Player Characters/Pranav]]
 - [[Player Characters/Bruce Harbour]]
 - [[NPCs/Blaze (Berry Farmer)]]
-- [[Regions/Verdantia/session-6-the-berry-mystery]]
+- [[session-6-the-berry-mystery]]
