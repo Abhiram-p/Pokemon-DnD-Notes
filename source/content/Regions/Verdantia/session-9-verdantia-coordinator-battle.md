@@ -19,8 +19,10 @@ The party suspects that fellow contestant [[NPCs/Evelina Rosewood|Evelyn]] may b
 
 The party races to stop the attack and successfully defuses the bomb in time. With the danger behind them, they prepare for the final performance.
 
-Mae gives a performance that wows both the audience and the judges. The competition ends with Mae winning her **first Ribbon**, bringing the campaign to a close.
+Mae gives a performance that wows both the audience and the judges. The competition ends with Mae winning her **first Ribbon**.
 
+
+After the competition, the party checks the quest board and accepts a new assignment: **The Strange Night**. This quest sets them on the road to their next adventure.
 ---
 
 ## Connected characters
