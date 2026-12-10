@@ -31,3 +31,4 @@ Verdantia is the first region the party travels through after arriving in Resear
 - [[session-8-the-pokemon-night-festival]]
 - [[session-9-verdantia-coordinator-battle]]
 - [[session-10-the-strange-night]]
+- [[session-11-the-strange-night-continues]]
